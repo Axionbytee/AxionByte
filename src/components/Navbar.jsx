@@ -45,7 +45,7 @@ export default function Navbar() {
       <nav className="container" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', height: '5rem' }}>
         <a href="/" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
           <div style={{ width: '2rem', height: '2rem', borderRadius: '0.5rem', background: 'var(--primary)', display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden' }}>
-            <img src="Axionbyte.png" alt="Logo" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+            <img src="/Axionbyte.png" alt="Logo" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
           </div>
           <span style={{ fontWeight: 600, fontSize: '1.125rem' }}>Axionbyte</span>
         </a>
@@ -100,4 +100,5 @@ export default function Navbar() {
     </motion.header>
   );
 }
+
 
