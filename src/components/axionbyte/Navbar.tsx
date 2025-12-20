@@ -43,7 +43,7 @@ export default function Navbar() {
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2">
             <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
-              <span className="text-primary-foreground font-bold text-lg"><img src="https://media.discordapp.net/attachments/1415281187420770405/1417412186296287322/Axionbyte.png?ex=692c9b37&is=692b49b7&hm=cbae0240c37cf35720410c2985674af4c683db2d1b70849aa7266b57a1fd038a&=&format=webp&quality=lossless&width=625&height=625" alt="" /></span>
+              <span className="text-primary-foreground font-bold text-lg"><img src="/AxionByte.png" alt="" /></span>
             </div>
             <span className="text-foreground font-semibold text-lg">axionbyte</span>
           </Link>
@@ -116,3 +116,4 @@ export default function Navbar() {
     </motion.header>
   );
 }
+
