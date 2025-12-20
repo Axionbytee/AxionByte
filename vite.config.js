@@ -4,10 +4,11 @@ import react from '@vitejs/plugin-react';
 export default defineConfig({
   plugins: [react()],
  
-  base: "/AxionByte/", 
+  base: "/axionByte/", 
   
   root: '.',
   build: {
     outDir: 'dist',
   },
 });
+
