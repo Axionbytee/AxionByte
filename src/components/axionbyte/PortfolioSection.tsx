@@ -41,7 +41,7 @@ const developers = [
     role: 'Backend Developer',
     description: 'DEVELOPER OF AXIONBYTE',
     image: 'https://media.discordapp.net/attachments/1415281187420770405/1417412186296287322/Axionbyte.png?ex=692d43f7&is=692bf277&hm=4dbe66b39565e0447efcf2881e77b01bdad8d900844d457d3d2695c9a17f3402&=&format=webp&quality=lossless&width=625&height=625',
-    github: 'https://github.com/Rebienald',
+    github: 'https://github.com/rebienalddev',
   },
 ];
 
@@ -107,3 +107,4 @@ export default function PortfolioSection() {
     </section>
   );
 }
+
