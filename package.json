@@ -2,7 +2,7 @@
   "name": "axionbyte",
   "version": "1.0.0",
   "description": "AxionByte - Your Gateway to Innovate Solutions",
-  "homepage": "https://Axionbytee.github.io/AxionByte", 
+  "homepage": "https://axionbytee.github.io/AxionByte", 
   "main": "server.js",
   "type": "module", 
   "scripts": {
@@ -34,4 +34,5 @@
     "vite": "^5.0.0"
   }
 }
+
 
