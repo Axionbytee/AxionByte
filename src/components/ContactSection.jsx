@@ -8,7 +8,7 @@ const contactCards = [
   { icon: Mail, title: 'Inquire us!', subtitle: 'Send us your inquiries/offers anytime', action: 'Get Started', isButton: true },
 ];
 
-const logoUrl = 'https://media.discordapp.net/attachments/1415281187420770405/1417412186296287322/Axionbyte.png?ex=692bf277&is=692aa0f7&hm=b67df0516874bebf24817ce4dbae7f93111e78e41d6be704ef26415ca4106af8&=&format=webp&quality=lossless&width=625&height=625';
+const logoUrl = 'Axionbyte.png';
 
 export default function ContactSection() {
   const ref = useRef(null);
@@ -81,3 +81,4 @@ export default function ContactSection() {
     </section>
   );
 }
+
